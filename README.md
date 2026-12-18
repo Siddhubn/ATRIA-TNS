@@ -1,6 +1,6 @@
 # ATRIA TNS | Java Practice
 
-**Live site:** https://siddhubn.github.io/ATRIA-TNS/
+**More Clarity at :** https://siddhubn.github.io/ATRIA-TNS/
 
 Small Java exercises for learning programming fundamentals and object-oriented design. The examples cover control flow, classes, interfaces, collections, streams, exceptions, threads, and JDBC.
 
