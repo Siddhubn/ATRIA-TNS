@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ATRIA TNS — Java practice classes</title>
+  <meta name="description" content="An Eclipse Java 8 project of standalone practice classes for control flow, OOP, collections, streams, threads, exceptions, and JDBC.">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0b0b0b">
+  <link rel="canonical" href="https://siddhubn.github.io/ATRIA-TNS/">
+  <meta property="og:title" content="ATRIA TNS">
+  <meta property="og:description" content="An Eclipse Java 8 project of standalone practice classes for control flow, OOP, collections, streams, threads, exceptions, and JDBC.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://siddhubn.github.io/ATRIA-TNS/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#content">ATRIA TNS</a>
+      <nav class="site-nav" aria-label="Sections">
+        <ul>
+          <li><a href="#what">What it is</a></li>
+          <li><a href="#used">Where it's used</a></li>
+          <li><a href="#run">Run locally</a></li>
+          <li><a href="#stack">Tech stack</a></li>
+          <li><a href="#future">Future scope</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="content">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="kicker">Java 8 · Eclipse</p>
+          <h1 id="content" tabindex="-1">ATRIA TNS</h1>
+          <p class="tagline">Standalone Java classes for fundamentals, object-oriented design, collections, and JDBC.</p>
+          <ul class="badges" aria-label="Technologies">
+            <li>Java 8</li>
+            <li>Eclipse</li>
+            <li>Collections</li>
+            <li>Streams</li>
+            <li>Threads</li>
+            <li>JDBC</li>
+          </ul>
+          <div class="hero-actions">
+            <a class="btn btn-github" href="https://github.com/Siddhubn/ATRIA-TNS">View on GitHub</a>
+          </div>
+        </div>
+        <aside class="hero-aside">
+          <svg class="mark" viewBox="0 0 160 160" fill="none" aria-hidden="true">
+            <rect x="28" y="20" width="104" height="120" stroke="#ffffff" stroke-width="3"/>
+            <path d="M28 46h104" stroke="#e10600" stroke-width="3"/>
+            <rect x="42" y="62" width="52" height="8" fill="#ffffff"/>
+            <rect x="42" y="80" width="76" height="6" fill="#e10600"/>
+            <rect x="42" y="96" width="64" height="6" fill="#ffffff"/>
+            <rect x="42" y="112" width="40" height="6" fill="#ffffff"/>
+          </svg>
+          <dl class="aside-facts">
+            <div>
+              <dt>Sources</dt>
+              <dd>150 Java files in atria-tns-java/src</dd>
+            </div>
+            <div>
+              <dt>Target</dt>
+              <dd>JavaSE-1.8, compiler compliance 1.8</dd>
+            </div>
+            <div>
+              <dt>JDBC</dt>
+              <dd>MySQL and PostgreSQL URLs in the source</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="what" aria-labelledby="what-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="section-index">01</p>
+          <h2 id="what-heading">What it is</h2>
+        </div>
+        <div class="prose">
+          <p>ATRIA TNS is a folder of small Java exercises. Each example is a class with its own <code>main</code>, or a type that a nearby <code>main</code> calls. There is no application server, no shared library build, and no Maven or Gradle file.</p>
+          <p>The Eclipse project is <code>atria-tns-java</code>. Source sits in <code>atria-tns-java/src</code>. The compiler settings in <code>.settings/org.eclipse.jdt.core.prefs</code> set source, target, and compliance to 1.8. <code>.classpath</code> uses the JavaSE-1.8 JRE and writes class files to <code>bin/</code>. That folder is listed in <code>atria-tns-java/.gitignore</code>.</p>
+          <p>Folders <code>day1</code> through <code>day8</code>, and <code>stack</code>, declare package <code>com.atria</code>, which matches the path. Most other folders still live under <code>src/com/atria/</code> but declare <code>package com.tnsif.…</code>. The four files in <code>jdbcprogram</code> declare <code>package com.tns.jdbcprogram</code>. <code>javac -d</code> follows the package line, not the folder name.</p>
+        </div>
+        <div class="card-grid">
+          <article class="card">
+            <h3>Days 1–8</h3>
+            <p><code>com.atria.day1</code> prints a line, shows data types, and casts. <code>day2</code> covers if, else, nested if, for, while, and do-while. <code>day3</code> covers constructors and encapsulation. <code>day4.first.Executor</code> sets and calls default, protected, and public members on <code>Base</code>.</p>
+          </article>
+          <article class="card">
+            <h3>Inheritance and types</h3>
+            <p><code>day5.SLInheritance</code> builds a <code>Student</code> that extends <code>Citizen</code>. <code>day6</code> defines overloaded <code>addition</code> methods on <code>MethodOverloading</code>. <code>day7.AbstractDemo</code> runs <code>Square</code> (side 2) and <code>Rectangle</code> (4 by 2) and prints the areas. <code>day8.final_</code> covers final variables and methods.</p>
+          </article>
+          <article class="card">
+            <h3>Later topics</h3>
+            <p>Under package <code>com.tnsif</code> there are collections (<code>ArrayList</code>, <code>LinkedList</code>, <code>Stack</code>, <code>Vector</code>), sets, strings, static blocks, <code>super</code>, method override, interfaces, lambdas, streams, threads, and exceptions. <code>com.atria.stack.StackDemoMenu</code> pushes and pops a stack of size 5.</p>
+          </article>
+          <article class="card">
+            <h3>JDBC samples</h3>
+            <p><code>com.tnsif.jdbcpro</code> opens <code>jdbc:mysql://localhost:3306/hyd11</code> and selects <code>booktitle</code>, <code>price</code>, and <code>qty</code> from <code>books</code>. <code>com.tns.jdbcprogram</code> mixes that MySQL URL with PostgreSQL URLs on port 5432. The user and password are written in each file. The repo has no driver jar.</p>
+          </article>
+          <article class="card">
+            <h3>Input from the console</h3>
+            <p><code>com.tnsif.scanner.Exec</code> reads a name and an income, then <code>Taxcalucation</code> sets tax to 0 at or below 16000, 5 up to 70000, and 10 above that. <code>com.tnsif.exception.Userdefined</code> reads an age and throws <code>Age</code> when it is under 18.</p>
+          </article>
+          <article class="card">
+            <h3>Repeated lessons</h3>
+            <p>The same ideas show up again outside the day folders: <code>inheritance</code>, <code>overloading</code>, <code>abstraction</code>, and <code>finalvariable</code>. <code>com.tnsif.overloading.Testoverloading</code> calls <code>Addition</code> and prints 9 and 15. The day 6 demo main does not call its methods.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="used" aria-labelledby="used-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="section-index">02</p>
+          <h2 id="used-heading">Where it's used</h2>
+        </div>
+        <div class="prose">
+          <p>You run one class at a time, on your own machine. Nothing in this repo depends on these classes as a library, and there is no hosted app.</p>
+        </div>
+        <div class="split-grid">
+          <article class="card">
+            <h3>A single class</h3>
+            <p>Compile with <code>javac -d out</code> and run the class named in the <code>package</code> line. <code>com.atria.day1.FirstProgram</code> prints <code>This is my first program.</code></p>
+          </article>
+          <article class="card">
+            <h3>The Eclipse project</h3>
+            <p>Import <code>atria-tns-java</code>. The project nature is <code>org.eclipse.jdt.core.javanature</code>, and the Java builder writes to <code>bin/</code>.</p>
+          </article>
+          <article class="card">
+            <h3>A console exercise</h3>
+            <p>Use the scanner tax class or the age check when you want a program that waits for a line of input and then prints a result.</p>
+          </article>
+          <article class="card">
+            <h3>A local database</h3>
+            <p>The JDBC classes expect a database you already run. MySQL examples use database <code>hyd11</code> on port 3306. PostgreSQL examples use <code>postgres</code> or <code>demo</code> on port 5432.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="run" aria-labelledby="run-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="section-index">03</p>
+          <h2 id="run-heading">Run it locally</h2>
+        </div>
+        <div class="prose">
+          <h3>Prerequisites</h3>
+          <ul class="plain-list">
+            <li>A JDK. The Eclipse project targets Java 8. Source, target, and compliance are 1.8.</li>
+            <li>For the JDBC classes, a database that matches the URL in that file, and a JDBC driver jar on the classpath. The repo does not include a driver, and <code>.classpath</code> does not list one.</li>
+          </ul>
+        </div>
+
+        <div class="copyable">
+          <div class="code-bar">
+            <p class="block-label">First program</p>
+            <div class="copy">
+              <button type="button" class="copy-button" command="--copy" commandfor="cmd-first" aria-label="Copy first program commands">
+                <svg class="icon icon-copy" aria-hidden="true"><use href="#i-copy"></use></svg>
+                <svg class="icon icon-check" aria-hidden="true"><use href="#i-check"></use></svg>
+              </button>
+              <span class="tip" role="status"></span>
+            </div>
+          </div>
+          <pre tabindex="0"><code id="cmd-first">cd atria-tns-java
+mkdir -p out
+javac -d out src/com/atria/day1/FirstProgram.java
+java -cp out com.atria.day1.FirstProgram</code></pre>
+        </div>
+        <p>That is the command from the README. The class prints <code>This is my first program.</code> Its package matches the folder.</p>
+
+        <div class="copyable">
+          <div class="code-bar">
+            <p class="block-label">Package name differs from the folder</p>
+            <div class="copy">
+              <button type="button" class="copy-button" command="--copy" commandfor="cmd-exception" aria-label="Copy exception demo commands">
+                <svg class="icon icon-copy" aria-hidden="true"><use href="#i-copy"></use></svg>
+                <svg class="icon icon-check" aria-hidden="true"><use href="#i-check"></use></svg>
+              </button>
+              <span class="tip" role="status"></span>
+            </div>
+          </div>
+          <pre tabindex="0"><code id="cmd-exception">cd atria-tns-java
+mkdir -p out
+javac -d out src/com/atria/exception/Division.java src/com/atria/exception/Demo.java
+java -cp out com.tnsif.exception.Demo</code></pre>
+        </div>
+        <p>The files are under <code>src/com/atria/exception/</code>, and both declare <code>package com.tnsif.exception</code>. <code>Demo</code> calls <code>Division.divide()</code>, which divides 6 by 0 and prints <code>exception welcome caught/ by zero</code>. Run other classes the same way: compile the <code>.java</code> path, then use the package written at the top of the file.</p>
+
+        <h3>Environment variables</h3>
+        <p>There are none. No file reads <code>System.getenv</code>, and there is no <code>.env</code>. JDBC user, password, host, port, and database name are string literals in the Java sources.</p>
+        <dl class="env-list">
+          <div>
+            <dt>MySQL URL</dt>
+            <dd><code>jdbc:mysql://localhost:3306/hyd11</code> in <code>jdbcpro/Jdbcselect.java</code>, <code>jdbcpro/Preparedstatement.java</code>, and <code>jdbcprogram/Preparedstatementdemo.java</code>. The select reads <code>booktitle</code>, <code>price</code>, and <code>qty</code> from <code>books</code>.</dd>
+          </div>
+          <div>
+            <dt>PostgreSQL URL</dt>
+            <dd><code>jdbc:postgresql://localhost:5432/postgres</code> in <code>jdbcprogram/Jdbcselect.java</code> (table <code>books</code>) and <code>praticedemo.java</code> (table <code>good</code>, columns <code>title</code>, <code>price</code>, <code>qty</code>). <code>j.java</code> uses database <code>demo</code> and <code>select * from stud</code>.</dd>
+          </div>
+        </dl>
+        <p>The README says the JDBC examples need a local MySQL test database and a JDBC driver. That matches the MySQL files. It does not mention the PostgreSQL URLs above. Follow the URL in the file you are running.</p>
+
+        <div class="copyable">
+          <div class="code-bar">
+            <p class="block-label">MySQL select that compiles</p>
+            <div class="copy">
+              <button type="button" class="copy-button" command="--copy" commandfor="cmd-jdbc" aria-label="Copy JDBC compile commands">
+                <svg class="icon icon-copy" aria-hidden="true"><use href="#i-copy"></use></svg>
+                <svg class="icon icon-check" aria-hidden="true"><use href="#i-check"></use></svg>
+              </button>
+              <span class="tip" role="status"></span>
+            </div>
+          </div>
+          <pre tabindex="0"><code id="cmd-jdbc">cd atria-tns-java
+mkdir -p out
+javac -d out src/com/atria/jdbcpro/Jdbcselect.java
+java -cp out com.tnsif.jdbcpro.Jdbcselect</code></pre>
+        </div>
+        <p><code>jdbcpro/Jdbcselect.java</code> uses only <code>java.sql</code>, so it compiles without an extra jar. At run time it still needs a MySQL server on <code>localhost:3306</code> with database <code>hyd11</code>, and the MySQL driver on the classpath. This repo does not ship that jar. <code>java</code> will fail the connection until both are in place.</p>
+        <p><code>jdbcprogram/j.java</code> and <code>jdbcprogram/praticedemo.java</code> also compile with the JDK alone. They need a PostgreSQL driver and a server on port 5432. <code>jdbcprogram/Jdbcselect.java</code> and <code>Preparedstatementdemo.java</code> do not compile as they stand: both import <code>com.mysql.cj.protocol.Resultset</code>, and that package is not in the JDK.</p>
+      </div>
+    </section>
+
+    <section class="section" id="stack" aria-labelledby="stack-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="section-index">04</p>
+          <h2 id="stack-heading">Tech stack</h2>
+        </div>
+        <ul class="stack">
+          <li>
+            <strong>Java 8</strong>
+            <p><code>.classpath</code> selects JavaSE-1.8. Compiler source, target, and compliance in <code>org.eclipse.jdt.core.prefs</code> are 1.8, with <code>release</code> enabled. Lambdas and streams in this tree are Java 8 library types.</p>
+          </li>
+          <li>
+            <strong>Eclipse</strong>
+            <p>Project name <code>atria-tns-java</code> in <code>.project</code>. Builder <code>org.eclipse.jdt.core.javabuilder</code>. Source folder <code>src</code>, output folder <code>bin</code>. File encoding is UTF-8.</p>
+          </li>
+          <li>
+            <strong>javac</strong>
+            <p>The README builds with <code>javac -d out</code> and runs with <code>java -cp out</code>. There is no <code>pom.xml</code> and no Gradle build.</p>
+          </li>
+          <li>
+            <strong>java.util and java.util.stream</strong>
+            <p>Lists, sets, <code>Comparator</code>, <code>Predicate</code>, <code>Consumer</code>, and stream <code>min</code>, <code>count</code>, <code>filter</code>, and <code>collect</code> in <code>com.tnsif.Streamapiprograms</code> and <code>com.tnsif.collections</code>.</p>
+          </li>
+          <li>
+            <strong>java.lang threads</strong>
+            <p><code>ExtendingThread</code> extends <code>Thread</code>. <code>ImplementingRunnable</code> implements <code>Runnable</code>. <code>Example.display</code> is a synchronized static method. <code>T.run</code> calls it, and <code>Tsynch</code> starts three <code>T</code> threads.</p>
+          </li>
+          <li>
+            <strong>JDBC</strong>
+            <p><code>java.sql.DriverManager</code>, <code>Statement</code>, and <code>ResultSet</code>. MySQL Connector/J is imported by two files and is not stored in the repo. PostgreSQL is used only as a URL. No driver jar is checked in.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="future" aria-labelledby="future-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="section-index">05</p>
+          <h2 id="future-heading">Future scope</h2>
+        </div>
+        <div class="prose">
+          <p>These are the next steps already visible in the source and the README.</p>
+        </div>
+        <ol class="steps">
+          <li>Make each <code>package</code> line match its folder, or move the files. Most classes under <code>src/com/atria/</code> declare <code>com.tnsif</code>, and <code>jdbcprogram</code> declares <code>com.tns.jdbcprogram</code>. <code>day1</code> through <code>day8</code> and <code>stack</code> already match <code>com.atria</code>.</li>
+          <li>Remove the second <code>public class Praticeprogram</code> in <code>multithreadingDemo/Praticeprogram.java</code>. javac reports a duplicate class and does not compile the file.</li>
+          <li>Fix <code>jdbcpro/Preparedstatement.java</code>. The try and catch braces do not match, so the file does not compile. <code>executeQuery(strselect)</code> also uses a name that is never declared. The insert and delete statements above it are comments.</li>
+          <li>Drop the unused import <code>com.mysql.cj.protocol.Resultset</code> in <code>jdbcprogram/Jdbcselect.java</code> and <code>Preparedstatementdemo.java</code>, or add MySQL Connector/J to the classpath. Those two files fail to compile without it. The code that runs uses <code>java.sql.ResultSet</code>.</li>
+          <li>Point the README at both databases, or change the PostgreSQL examples. It currently mentions only MySQL. <code>j.java</code> and <code>praticedemo.java</code> open PostgreSQL, and no file reads a host or password from the environment.</li>
+          <li>Put a driver on the classpath. <code>.classpath</code> lists the JRE and <code>src</code> only. <code>jdbcpro/Jdbcselect.java</code> compiles, then fails at run time until MySQL and its driver are available.</li>
+          <li>Uncomment <code>day4/second/Executor.java</code>, or delete it. The <code>Base</code> import and every field access are comments, so that <code>main</code> does nothing. <code>day4/first/Executor.java</code> is the one that calls the access methods.</li>
+          <li>Call <code>MethodOverloading.addition</code> from <code>day6/OverloadingDemo.java</code>. That <code>main</code> is empty, and <code>MethodOverloading</code> has no <code>main</code> of its own.</li>
+          <li>Decide which stream lines in <code>JavaStreamexample.java</code> should run. Filter, sum, and max are comments. The live lines print the minimum price and the count of products priced under 10000.</li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Built by <a href="https://github.com/Siddhubn">Siddharth B N</a></p>
+    </div>
+  </footer>
+
+  <svg xmlns="http://www.w3.org/2000/svg" class="sprite" aria-hidden="true">
+    <symbol id="i-copy" viewBox="0 0 24 24">
+      <rect x="8" y="8" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.75"></rect>
+      <path d="M16 8V5H4v12h3" fill="none" stroke="currentColor" stroke-width="1.75"></path>
+    </symbol>
+    <symbol id="i-check" viewBox="0 0 24 24">
+      <path d="M5 12.5 10 17.5 19 7.5" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"></path>
+    </symbol>
+  </svg>
+  <script src="script.js"></script>
+</body>
+</html>
